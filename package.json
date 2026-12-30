@@ -1,0 +1,25 @@
+{
+  "name": "vela",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "vite": "8.4.4",
+    "@vitejs/plugin-react": "6.3.1",
+    "sass": "1.109.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
